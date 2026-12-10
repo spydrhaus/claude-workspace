@@ -1,0 +1,146 @@
+# Decap CMS setup for Maie-be Balloons. Ruby logs in at /admin.
+# She can change words and photos only. Layout, colours and animations live in the code.
+backend:
+  name: git-gateway
+  branch: maie-be-balloons
+local_backend: true          # for spydrhaus only: run `npx decap-server` from the repo root, plus `npm start` here, to edit locally
+
+media_folder: "maie-be-balloons/src/images/uploads"
+public_folder: "/images/uploads"
+site_url: "https://maiebeballoons.co.uk"   # change to the real domain
+display_url: "https://maiebeballoons.co.uk"
+locale: "en"
+publish_mode: simple
+
+collections:
+  # ---------- One form per page ----------
+  - name: "pages"
+    label: "Pages"
+    editor: { preview: false }
+    files:
+      - name: "home"
+        label: "Home page"
+        file: "maie-be-balloons/src/_data/home.json"
+        fields:
+          - { name: "tagline", label: "Line under the logo", widget: "string" }
+          - { name: "occasions_heading", label: "Occasions heading", widget: "string" }
+          - { name: "occasions_intro", label: "Line under the occasions heading", widget: "text" }
+          - { name: "displays_heading", label: "Displays heading", widget: "string" }
+          - { name: "displays_intro", label: "Line under the displays heading", widget: "text" }
+          - { name: "recent_heading", label: "Recent displays heading", widget: "string" }
+          - { name: "band_heading", label: "Green band heading", widget: "string" }
+          - { name: "band_text", label: "Green band text", widget: "text" }
+          - { name: "seo_title", label: "Google title", widget: "string", hint: "What shows as the link in Google. Keep under 60 characters." }
+          - { name: "seo_description", label: "Google description", widget: "text", hint: "The line under the link in Google. Keep under 155 characters." }
+      - name: "services"
+        label: "Services & prices page"
+        file: "maie-be-balloons/src/_data/services.json"
+        fields:
+          - { name: "heading", label: "Page heading", widget: "string" }
+          - { name: "intro", label: "Intro paragraph", widget: "text" }
+          - { name: "faqs_heading", label: "Questions heading", widget: "string" }
+          - name: "faqs"
+            label: "Good to know"
+            label_singular: "question"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: "title", label: "Question", widget: "string" }
+              - { name: "answer", label: "Answer", widget: "text" }
+          - { name: "band_heading", label: "Green band heading", widget: "string" }
+          - { name: "band_text", label: "Green band text", widget: "text" }
+          - { name: "seo_title", label: "Google title", widget: "string" }
+          - { name: "seo_description", label: "Google description", widget: "text" }
+      - name: "gallerypage"
+        label: "Gallery page"
+        file: "maie-be-balloons/src/_data/gallerypage.json"
+        fields:
+          - { name: "heading", label: "Page heading", widget: "string" }
+          - { name: "intro", label: "Intro paragraph", widget: "text" }
+          - { name: "follow_text", label: "Line above the Instagram button", widget: "string" }
+          - { name: "seo_title", label: "Google title", widget: "string" }
+          - { name: "seo_description", label: "Google description", widget: "text" }
+      - name: "enquire"
+        label: "Enquire page"
+        file: "maie-be-balloons/src/_data/enquire.json"
+        fields:
+          - { name: "heading", label: "Page heading", widget: "string" }
+          - { name: "intro", label: "Intro paragraph", widget: "text" }
+          - { name: "thanks_text", label: "Message after someone sends an enquiry", widget: "text" }
+          - { name: "seo_title", label: "Google title", widget: "string" }
+          - { name: "seo_description", label: "Google description", widget: "text" }
+      - name: "footer"
+        label: "Footer and social links"
+        file: "maie-be-balloons/src/_data/footer.json"
+        fields:
+          - { name: "place", label: "Location line", widget: "string" }
+          - { name: "instagram", label: "Instagram link", widget: "string" }
+          - { name: "facebook", label: "Facebook link", widget: "string" }
+          - { name: "tiktok", label: "TikTok link", widget: "string" }
+
+  # ---------- Display types: cards on Home + rows on Services ----------
+  - name: "displays"
+    label: "Displays and prices"
+    label_singular: "display"
+    folder: "maie-be-balloons/src/_data/displays"
+    extension: "json"
+    format: "json"
+    create: true
+    delete: true
+    identifier_field: "title"
+    slug: "{{slug}}"
+    sortable_fields: ["order", "title"]
+    summary: "{{order}}. {{title}} (from {{price_from}})"
+    fields:
+      - { name: "title", label: "Name", widget: "string" }
+      - { name: "order", label: "Position (1 = first)", widget: "number", value_type: "int" }
+      - { name: "photo", label: "Photo", widget: "image", choose_url: false }
+      - { name: "alt", label: "Describe the photo", widget: "string", hint: "A short description for blind visitors and Google, e.g. Pink balloon arch round a birthday backdrop" }
+      - { name: "short", label: "Short description (home page card)", widget: "text" }
+      - { name: "description", label: "Description (Services & prices page)", widget: "text" }
+      - { name: "included", label: "What's included", label_singular: "item", widget: "list", field: { name: "item", label: "Item", widget: "string" } }
+      - { name: "options", label: "Sizes or options", widget: "string", required: false }
+      - { name: "price_from", label: "Price from", widget: "string", hint: "Just the price, e.g. £120. The site adds the word From." }
+      - { name: "on_home", label: "Show on the home page", widget: "boolean", default: true }
+
+  # ---------- Occasion cards ----------
+  - name: "occasions"
+    label: "Occasions"
+    label_singular: "occasion"
+    folder: "maie-be-balloons/src/_data/occasions"
+    extension: "json"
+    format: "json"
+    create: false
+    delete: false
+    identifier_field: "title"
+    summary: "{{order}}. {{title}}"
+    fields:
+      - { name: "title", label: "Name", widget: "string", hint: "If you rename one, change the matching gallery photos too." }
+      - { name: "order", label: "Position", widget: "number", value_type: "int" }
+      - { name: "photo", label: "Photo", widget: "image", choose_url: false }
+      - { name: "alt", label: "Describe the photo", widget: "string" }
+      - { name: "text", label: "Card text", widget: "text" }
+
+  # ---------- Gallery: one entry per photo ----------
+  - name: "gallery"
+    label: "Gallery photos"
+    label_singular: "gallery photo"
+    folder: "maie-be-balloons/src/_data/gallery"
+    extension: "json"
+    format: "json"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}} · {{occasion}} · {{title}}"
+    sortable_fields: ["date", "occasion"]
+    view_filters:
+      - { label: "Birthdays", field: occasion, pattern: "Birthdays" }
+      - { label: "Weddings", field: occasion, pattern: "Weddings" }
+      - { label: "In Recent displays", field: recent, pattern: true }
+    fields:
+      - { name: "title", label: "Short name (only you see this)", widget: "string" }
+      - { name: "photo", label: "Photo", widget: "image", choose_url: false }
+      - { name: "alt", label: "Describe the photo", widget: "string", hint: "e.g. Rose gold 80th birthday backdrop with foil numbers" }
+      - { name: "occasion", label: "Occasion", widget: "select", options: ["Birthdays", "Engagements", "Baby showers", "Weddings", "Corporate"] }
+      - { name: "date", label: "Date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD" }
+      - { name: "recent", label: "Show in Recent displays on the home page", widget: "boolean", default: false, hint: "The newest three ticked photos show on the home page." }

@@ -1,0 +1,24 @@
+---
+layout: base.njk
+nav: gallery
+permalink: /gallery/
+---
+<section class="pagehero">
+<div class="pagecard"><h1 class="pagetitle serif">{{ gallerypage.heading }}</h1><p>{{ gallerypage.intro }}</p></div>
+<div class="scal scal-bottom" aria-hidden="true"></div>
+</section>
+<section class="galsec">
+<div class="inner">
+<div class="chips" role="group" aria-label="Filter by occasion">
+<button type="button" class="chip" data-f="all" aria-pressed="true">All</button>
+{% for o in occasions | sortedValues("order") %}<button type="button" class="chip" data-f="{{ o.title }}" aria-pressed="false">{{ o.title }}</button>
+{% endfor %}
+</div>
+<div class="gal">
+{% for g in gallery | sortedValues("date", true) %}
+<div class="ph" data-occ="{{ g.occasion }}"><img src="{{ g.photo | img(500) }}" alt="{{ g.alt }}" loading="lazy" width="500" height="625"></div>
+{% endfor %}
+</div>
+<div class="follow"><p>{{ gallerypage.follow_text }}</p><a class="btn btn-white btn-md" href="{{ footer.instagram }}">Follow on Instagram</a></div>
+</div>
+</section>

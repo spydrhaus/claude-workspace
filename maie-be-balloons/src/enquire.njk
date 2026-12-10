@@ -1,0 +1,25 @@
+---
+layout: base.njk
+nav: enquire
+permalink: /enquire/
+---
+<section class="pagehero">
+<div class="pagecard"><h1 class="pagetitle serif">{{ enquire.heading }}</h1><p>{{ enquire.intro }}</p></div>
+<div class="scal scal-bottom" aria-hidden="true"></div>
+</section>
+<div class="formwrap">
+<form class="form" name="enquiry" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+<input type="hidden" name="form-name" value="enquiry">
+<p class="hp"><label>Leave this empty <input name="company"></label></p>
+<div class="fields">
+<label>Your name<input class="fld" name="name" autocomplete="name" required></label>
+<label>Email<input class="fld" type="email" name="email" autocomplete="email" required></label>
+<label>Phone<input class="fld" type="tel" name="phone" autocomplete="tel"></label>
+<label>Occasion<select class="fld" name="occasion">{% for o in occasions | sortedValues("order") %}<option>{{ o.title }}</option>{% endfor %}<option>Something else</option></select></label>
+<label>Date of the event<input class="fld" type="date" name="date"></label>
+<label>Venue or town<input class="fld" name="venue"></label>
+</div>
+<label>Tell us about your ideas<textarea class="fld" name="message" placeholder="Colours, the type of display, names or ages to add…"></textarea></label>
+<div><button type="submit" class="btn btn-green">Send enquiry</button></div>
+</form>
+</div>

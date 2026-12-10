@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+{% set seo = home if nav == "home" else (services if nav == "services" else (gallerypage if nav == "gallery" else enquire)) %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ seo.seo_title }}</title>
+<meta name="description" content="{{ seo.seo_description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ seo.seo_title }}">
+<meta property="og:description" content="{{ seo.seo_description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/doily.webp">
+<meta name="theme-color" content="#2F5540">
+<link rel="icon" href="/assets/img/doily.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/maie-pop.js" defer></script>
+{% if balloons %}<script src="/assets/js/maie-balloons.js" defer></script>{% endif %}
+<script src="/assets/js/site.js" defer></script>
+<script>
+// Ruby's invite and password-reset emails land here: load the login box only when needed, then send her to the editor.
+if (/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)) {
+  var s = document.createElement('script'); s.src = 'https://identity.netlify.com/v1/netlify-identity-widget.js';
+  s.onload = function () { netlifyIdentity.on('login', function () { location.href = '/admin/'; }); };
+  document.head.appendChild(s);
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Maie-be Balloons","description":"Handmade balloon displays for birthdays, weddings, baby showers and corporate events.","areaServed":"Shepperton, Surrey","address":{"@type":"PostalAddress","addressLocality":"Shepperton","addressRegion":"Surrey","addressCountry":"GB"},"url":"{{ site.url }}","sameAs":["{{ footer.instagram }}","{{ footer.facebook }}","{{ footer.tiktok }}"]}</script>
+</head>
+<body>
+<maie-pop></maie-pop>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head{% if floatingHeader %} is-floating{% endif %}">
+<nav class="topnav" aria-label="Main">
+<a class="logo brand" href="/">Maie-be Balloons</a>
+<div class="navlinks">
+<a class="ul" href="/"{% if nav == 'home' %} aria-current="page"{% endif %}>Home</a>
+<a class="ul" href="/services/"{% if nav == 'services' %} aria-current="page"{% endif %}>Services &amp; prices</a>
+<a class="ul" href="/gallery/"{% if nav == 'gallery' %} aria-current="page"{% endif %}>Gallery</a>
+</div>
+<a class="btn btn-green btn-sm" href="/enquire/">Enquire</a>
+</nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="site-foot">
+<div class="inner">
+<span class="brand">Maie-be Balloons</span>
+<span>{{ footer.place }} · <a href="{{ footer.instagram }}">Instagram</a> · <a href="{{ footer.facebook }}">Facebook</a> · <a href="{{ footer.tiktok }}">TikTok</a> · <span class="credit">Website by <a href="https://spydrhaus.co.uk">spydrhaus</a></span></span>
+</div>
+</footer>
+</body>
+</html>

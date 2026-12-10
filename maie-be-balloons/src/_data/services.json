@@ -1,0 +1,27 @@
+{
+  "seo_title": "Services & prices | Maie-be Balloons",
+  "seo_description": "Balloon arches, hoops, bobo balloons, number stacks and garlands made to order in Shepperton. Prices from, delivery and set-up.",
+  "heading": "Services & prices",
+  "intro": "Every display is made to order in your colours. Prices are a starting guide, and we'll confirm yours once we know the details.",
+  "faqs_heading": "Good to know",
+  "faqs": [
+    {
+      "title": "Delivery and set-up",
+      "answer": "[How delivery and set-up work]"
+    },
+    {
+      "title": "Deposits and booking",
+      "answer": "[How much deposit secures your date]"
+    },
+    {
+      "title": "Areas we cover",
+      "answer": "Shepperton and [OTHER AREAS]."
+    },
+    {
+      "title": "Collection afterwards",
+      "answer": "[Whether displays are collected afterwards]"
+    }
+  ],
+  "band_heading": "Not sure what you need?",
+  "band_text": "Tell us about the day and we'll suggest a display to suit the room and the budget."
+}
