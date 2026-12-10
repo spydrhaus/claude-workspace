@@ -197,3 +197,9 @@ textarea.fld{min-height:140px;resize:vertical}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
 @media (prefers-reduced-motion:reduce){.enter,.popin{animation:none}.btn,.card,.ph img{transition:none}}
 .form .fld{font-family:Quicksand,system-ui,sans-serif;font-weight:500}
+/* curly font must win over the button reset above */
+.btn,.chip,.tagline{font-family:'Cherry Swash',Quicksand,serif}
+.tagline{font-weight:400;font-size:17px}
+/* prices in the paragraph font */
+.card .foot strong,.price{font-family:Quicksand,system-ui,sans-serif;font-weight:700}
+.price{font-size:22px}
