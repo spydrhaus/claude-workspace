@@ -1,5 +1,6 @@
 {
   "title": "Garlands",
+  "price_from": "£80",
   "order": 5,
   "photo": "/images/uploads/wedding-welcome-garland.webp",
   "alt": "Sage, white and gold balloon garland around a wedding welcome sign",
@@ -10,6 +11,5 @@
     "[What's included]"
   ],
   "options": "[Sizes or options]",
-  "price_from": "[£ PRICE]",
   "on_home": false
 }
