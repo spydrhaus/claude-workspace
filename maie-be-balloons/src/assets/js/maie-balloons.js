@@ -63,6 +63,12 @@
     }
     step(t) {
       const E = this.E, K = this.K, idle = this.still ? 0 : 1;
+      // Once the hero is scrolled off screen, park: hide the bunches and stop touching the page at all,
+      // so nothing changes while the visitor reads further down (this caused jumps on iPhone Safari).
+      const box = this.getBoundingClientRect();
+      const away = box.bottom < 0 || box.top > window.innerHeight;
+      if (away !== this._away) { this._away = away; this.shadowRoot.querySelectorAll('svg').forEach((s) => { s.style.visibility = away ? 'hidden' : ''; }); }
+      if (away) return;
       let prog = -1;
       if (!this.still) {
         const h = this.getBoundingClientRect();

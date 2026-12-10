@@ -2,6 +2,7 @@
 :root{--green:#2F5540;--ink:#1F3D2B;--cream:#F7EBD1;--paper:#FFFDF8;--white:#FFFFFF;--muted:#33493B;--mint:#A8D5B5;--sage:#9FB19F;--gold:#C9A04F;--line:#E4D8BC;
   --stripes:repeating-linear-gradient(90deg,#2F5540 0 48px,#F7EBD1 48px 96px)}
 *,*::before,*::after{box-sizing:border-box}
+html{overflow-anchor:none}
 body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip}
 img{max-width:100%}
 a{color:var(--green)}a:hover{color:var(--ink)}
