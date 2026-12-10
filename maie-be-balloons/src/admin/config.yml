@@ -97,11 +97,11 @@ collections:
           - { name: "thanks_heading", label: "Thank-you page heading", widget: "string", hint: "If the visitor gave their name, it shows as Thank you, (name)! instead." }
           - { name: "thanks_button", label: "Thank-you page button", widget: "string" }
       - name: "footer"
-        label: "Footer and social links"
+        label: "Social media links and location"
         file: "maie-be-balloons/src/_data/footer.json"
         fields:
           - { name: "place", label: "Location line", widget: "string" }
-          - { name: "instagram", label: "Instagram link", widget: "string" }
+          - { name: "instagram", label: "Instagram link", widget: "string", hint: "The full web address of your profile, starting https://" }
           - { name: "facebook", label: "Facebook link", widget: "string" }
           - { name: "tiktok", label: "TikTok link", widget: "string" }
 
