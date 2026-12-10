@@ -8,12 +8,12 @@ balloons: true
 <maie-balloons aria-hidden="true"></maie-balloons>
 <div class="doily enter">
 <img src="/assets/img/doily.webp" alt="Maie-be Balloons" width="500" height="500">
-<h1 class="sr">Maie-be Balloons, balloon displays in Shepperton</h1>
+<h1 class="sr">{{ labels.hidden_heading }}</h1>
 </div>
 <p class="tagline enter d1">{{ home.tagline }}</p>
 <div class="hero-ctas enter d2">
-<a class="btn btn-green" href="/enquire/">Enquire</a>
-<a class="btn btn-light" href="/gallery/">See the gallery</a>
+<a class="btn btn-green" href="/enquire/">{{ labels.enquire_button }}</a>
+<a class="btn btn-light" href="/gallery/">{{ labels.gallery_button }}</a>
 </div>
 <div class="scal scal-bottom" aria-hidden="true" style="z-index:0"></div>
 </section>
@@ -27,7 +27,7 @@ balloons: true
 <article class="card occ reveal">
 <h3 class="serif">{{ o.title }}</h3>
 <div class="ph"><img src="{{ o.photo | img(480) }}" alt="{{ o.alt }}" loading="lazy" width="480" height="600"></div>
-<div class="body"><p>{{ o.text }}</p><a class="ul" href="/enquire/">Plan yours →</a></div>
+<div class="body"><p>{{ o.text }}</p><a class="ul" href="/enquire/">{{ labels.plan_link }}</a></div>
 </article>
 {% endfor %}
 </div>
@@ -44,7 +44,7 @@ balloons: true
 <h3 class="serif">{{ d.title }}</h3>
 <div class="ph"><img src="{{ d.photo | img(600) }}" alt="{{ d.alt }}" loading="lazy" width="600" height="750"></div>
 <div class="body"><p>{{ d.short }}</p>
-<div class="foot"><strong>From {{ d.price_from }}</strong><a class="ul" href="/services/">See packages →</a></div></div>
+<div class="foot"><strong>{{ labels.from_word }} {{ d.price_from }}</strong><a class="ul" href="/services/">{{ labels.packages_link }}</a></div></div>
 </article>
 {% endif %}{% endfor %}
 </div>
@@ -67,6 +67,6 @@ balloons: true
 <div class="inner">
 <h2 class="serif reveal">{{ home.band_heading }}</h2>
 <p class="reveal">{{ home.band_text }}</p>
-<a class="btn btn-cream reveal" href="/enquire/">Enquire</a>
+<a class="btn btn-cream reveal" href="/enquire/">{{ labels.enquire_button }}</a>
 </div>
 </section>

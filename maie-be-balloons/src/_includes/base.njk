@@ -39,11 +39,11 @@ if (/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)) {
 <nav class="topnav" aria-label="Main">
 <a class="logo brand" href="/">Maie-be Balloons</a>
 <div class="navlinks">
-<a class="ul" href="/"{% if nav == 'home' %} aria-current="page"{% endif %}>Home</a>
-<a class="ul" href="/services/"{% if nav == 'services' %} aria-current="page"{% endif %}>Services &amp; prices</a>
-<a class="ul" href="/gallery/"{% if nav == 'gallery' %} aria-current="page"{% endif %}>Gallery</a>
+<a class="ul" href="/"{% if nav == 'home' %} aria-current="page"{% endif %}>{{ labels.nav_home }}</a>
+<a class="ul" href="/services/"{% if nav == 'services' %} aria-current="page"{% endif %}>{{ labels.nav_services }}</a>
+<a class="ul" href="/gallery/"{% if nav == 'gallery' %} aria-current="page"{% endif %}>{{ labels.nav_gallery }}</a>
 </div>
-<a class="btn btn-green btn-sm" href="/enquire/">Enquire</a>
+<a class="btn btn-green btn-sm" href="/enquire/">{{ labels.enquire_button }}</a>
 </nav>
 </header>
 <main id="main">

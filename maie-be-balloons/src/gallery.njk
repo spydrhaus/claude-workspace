@@ -10,7 +10,7 @@ permalink: /gallery/
 <section class="galsec">
 <div class="inner">
 <div class="chips" role="group" aria-label="Filter by occasion">
-<button type="button" class="chip" data-f="all" aria-pressed="true">All</button>
+<button type="button" class="chip" data-f="all" aria-pressed="true">{{ labels.gallery_all }}</button>
 {% for o in occasions | sortedValues("order") %}<button type="button" class="chip" data-f="{{ o.title }}" aria-pressed="false">{{ o.title }}</button>
 {% endfor %}
 </div>

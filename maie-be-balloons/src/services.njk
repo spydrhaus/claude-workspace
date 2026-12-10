@@ -16,7 +16,7 @@ permalink: /services/
 <h2 class="serif">{{ d.title }}</h2>
 <p>{{ d.description }}</p>
 <ul>{% for i in d.included %}<li>{{ i }}</li>{% endfor %}{% if d.options %}<li>{{ d.options }}</li>{% endif %}</ul>
-<div class="row"><span class="price">From {{ d.price_from }}</span><a class="btn btn-green btn-md" href="/enquire/">Enquire</a></div>
+<div class="row"><span class="price">{{ labels.from_word }} {{ d.price_from }}</span><a class="btn btn-green btn-md" href="/enquire/">{{ labels.enquire_button }}</a></div>
 </div>
 </article>
 {% endfor %}
@@ -32,6 +32,6 @@ permalink: /services/
 <div class="inner">
 <h2 class="serif reveal">{{ services.band_heading }}</h2>
 <p class="reveal">{{ services.band_text }}</p>
-<a class="btn btn-cream reveal" href="/enquire/">Enquire</a>
+<a class="btn btn-cream reveal" href="/enquire/">{{ labels.enquire_button }}</a>
 </div>
 </section>

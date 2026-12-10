@@ -70,6 +70,32 @@ collections:
           - { name: "thanks_text", label: "Message after someone sends an enquiry", widget: "text" }
           - { name: "seo_title", label: "Google title", widget: "string" }
           - { name: "seo_description", label: "Google description", widget: "text" }
+      - name: "labels"
+        label: "Buttons, menu and form wording"
+        file: "maie-be-balloons/src/_data/labels.json"
+        fields:
+          - { name: "enquire_button", label: "Enquire buttons (every page)", widget: "string", hint: "Keep this short. It's the main button on the site." }
+          - { name: "gallery_button", label: "Second button on the home page", widget: "string" }
+          - { name: "plan_link", label: "Link on the occasion cards", widget: "string" }
+          - { name: "packages_link", label: "Link on the display cards", widget: "string" }
+          - { name: "from_word", label: "Word before prices", widget: "string", hint: "e.g. From" }
+          - { name: "nav_home", label: "Menu: home", widget: "string" }
+          - { name: "nav_services", label: "Menu: services page", widget: "string" }
+          - { name: "nav_gallery", label: "Menu: gallery", widget: "string" }
+          - { name: "gallery_all", label: "Gallery filter: show everything", widget: "string" }
+          - { name: "hidden_heading", label: "Home page heading for Google (not shown)", widget: "string", hint: "Read by Google and screen readers. Mention what you do and where." }
+          - { name: "form_name", label: "Form: name", widget: "string" }
+          - { name: "form_email", label: "Form: email", widget: "string" }
+          - { name: "form_phone", label: "Form: phone", widget: "string" }
+          - { name: "form_occasion", label: "Form: occasion", widget: "string" }
+          - { name: "form_other", label: "Form: last occasion choice", widget: "string" }
+          - { name: "form_date", label: "Form: date", widget: "string" }
+          - { name: "form_venue", label: "Form: venue", widget: "string" }
+          - { name: "form_message", label: "Form: message box", widget: "string" }
+          - { name: "form_placeholder", label: "Form: hint inside the message box", widget: "string" }
+          - { name: "form_send", label: "Form: send button", widget: "string" }
+          - { name: "thanks_heading", label: "Thank-you page heading", widget: "string", hint: "If the visitor gave their name, it shows as Thank you, (name)! instead." }
+          - { name: "thanks_button", label: "Thank-you page button", widget: "string" }
       - name: "footer"
         label: "Footer and social links"
         file: "maie-be-balloons/src/_data/footer.json"
