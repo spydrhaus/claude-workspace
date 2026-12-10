@@ -11,7 +11,7 @@
     .bunch{position:absolute;bottom:0;width:clamp(190px,26vw,380px);height:auto;aspect-ratio:360/620;overflow:visible}
     .bunch-L{left:max(-20px,calc(50% - 720px))}
     .bunch-R{right:max(-20px,calc(50% - 720px))}
-    @media (max-width:760px){.bunch{width:140px}}
+    @media (max-width:760px){.bunch{width:min(38vw,180px)}.bunch-L{left:-12px}.bunch-R{right:-12px}}
   `;
   const REST = [[105,170,1.0],[215,120,1.12],[150,290,0.9],[265,255,0.95],[80,370,0.78],[255,170,1.0],[140,120,1.12],[210,290,0.9],[95,255,0.95],[280,370,0.78]];
   const ORDER = [3,7,0,5,9,1,8,4,2,6];
