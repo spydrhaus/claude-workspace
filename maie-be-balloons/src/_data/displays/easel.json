@@ -1,0 +1,16 @@
+{
+  "title": "Easel",
+  "price_from": "£80",
+  "order": 6,
+  "photo": "/images/uploads/0e6265aa-76fd-4cc1-a0d2-6e070293aa97.jpg",
+  "alt": "black and white balloons wrapped around an easel and welcome sign",
+  "short": "balloon garland wrapped around easel with custom welcome sign",
+  "description": "balloon garlands framing easels and welcome signs ",
+  "included": [
+    "Custom acrylic board",
+    "Metal easel",
+    "Any floral inserts"
+  ],
+  "options": "4ft ",
+  "on_home": true
+}
