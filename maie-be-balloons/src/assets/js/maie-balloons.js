@@ -64,7 +64,12 @@
     step(t) {
       const E = this.E, K = this.K, idle = this.still ? 0 : 1;
       let prog = -1;
-      if (!this.still) { const h = this.getBoundingClientRect(); prog = -h.top / (h.height * 0.6); }
+      if (!this.still) {
+        const h = this.getBoundingClientRect();
+        // Phones: the bunches sit at the bottom of the hero, so hold on to them until the visitor has scrolled
+        // a third of the way, then let them go over the rest, so the stripes never sit empty on screen.
+        prog = window.innerWidth <= 760 ? (-h.top - h.height * 0.3) / (h.height * 0.55) : -h.top / (h.height * 0.6);
+      }
     const local = {};
     ['svgL', 'svgR'].forEach((s) => {
       if (!E[s]) return;
