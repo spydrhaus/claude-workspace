@@ -1,5 +1,6 @@
 {
   "title": "Bobo balloons",
+  "price_from": "£10",
   "order": 3,
   "photo": "/images/uploads/bobo-40th.webp",
   "alt": "Clear bobo balloon lettered Happy 40th, filled with blue and gold minis in a gift box",
@@ -10,6 +11,5 @@
     "[What's included]"
   ],
   "options": "[Sizes or options]",
-  "price_from": "[£ PRICE]",
   "on_home": true
 }
