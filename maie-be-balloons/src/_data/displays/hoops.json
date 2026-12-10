@@ -1,5 +1,6 @@
 {
   "title": "Hoops",
+  "price_from": "£160",
   "order": 2,
   "photo": "/images/uploads/gold-hoop-garland.webp",
   "alt": "Gold hoop wrapped in a green, white and gold balloon garland",
@@ -10,6 +11,5 @@
     "[What's included]"
   ],
   "options": "[Sizes or options]",
-  "price_from": "[£ PRICE]",
   "on_home": true
 }
