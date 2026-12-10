@@ -1,8 +1,9 @@
 {
   "title": "Number stacks",
+  "price_from": "[£ PRICE]",
   "order": 4,
-  "photo": "/images/uploads/number-stack-27.webp",
-  "alt": "Silver 27 number stack with a robot character foil on a chrome balloon base",
+  "photo": "/images/uploads/creacion_2026-10-26_08-46-01.png",
+  "alt": "cream 3 number stack with a trex character foil on a light and dark green balloon base",
   "short": "Giant foil numbers on a balloon base, finished with a name, bows and their favourite character. They stand on their own anywhere in the room.",
   "description": "Giant foil numbers on a balloon base, finished with a name, bows and their favourite character.",
   "included": [
@@ -10,6 +11,5 @@
     "[What's included]"
   ],
   "options": "[Sizes or options]",
-  "price_from": "[£ PRICE]",
   "on_home": true
 }
