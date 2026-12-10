@@ -53,7 +53,7 @@ balloons: true
 
 <section class="recent" id="recent">
 <div class="inner">
-<div class="recent-top reveal"><h2 class="serif">{{ home.recent_heading }}</h2><a class="btn btn-white btn-md" href="{{ footer.instagram }}">Follow on Instagram</a></div>
+<div class="recent-top reveal"><h2 class="serif">{{ home.recent_heading }}</h2>{% include "socials.njk" %}</div>
 <div class="grid3">
 {% for g in gallery | sortedValues("date", true) | onlyTrue("recent") | first3 %}
 <a class="ph reveal" href="{{ footer.instagram }}"><img src="{{ g.photo | img(600) }}" alt="{{ g.alt }}" loading="lazy" width="600" height="750"></a>

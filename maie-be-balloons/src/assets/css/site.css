@@ -135,6 +135,12 @@ textarea.fld{min-height:140px;resize:vertical}
 .thanks h1{margin:0;font-size:46px;line-height:1.1}.thanks p{margin:0;font-size:18px;line-height:1.55;color:var(--muted)}
 @keyframes pop{0%{transform:scale(.9);opacity:0}100%{transform:none;opacity:1}}.popin{animation:pop .35s cubic-bezier(.2,.7,.2,1) both}
 
+/* social buttons */
+.socials{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.social{gap:10px;padding:0 20px}
+.social svg{width:20px;height:20px;flex:none}
+@media (max-width:760px){.socials{width:100%;flex-wrap:nowrap;gap:8px}.social{flex:1 1 0;justify-content:center;gap:6px;padding:0 8px;font-size:14px}.social svg{width:18px;height:18px}}
+
 /* footer */
 .site-foot{background:var(--ink);color:#DCE5D3;padding:28px 32px}
 .site-foot .inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
