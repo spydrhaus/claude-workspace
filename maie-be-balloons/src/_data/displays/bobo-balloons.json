@@ -1,12 +1,15 @@
 {
   "title": "Bobo balloons",
-  "price_from": "£10",
+  "price_from": "£8",
   "order": 3,
   "photo": "/images/uploads/bobo-40th.webp",
   "alt": "Clear bobo balloon lettered Happy 40th, filled with blue and gold minis in a gift box",
   "short": "Clear bubble balloons filled with minis, lettered with a name and a message, and set in a gift box.",
   "description": "Clear bubble balloons filled with minis, lettered with a name and a message, and set in a gift box.",
-  "included": [],
-  "options": "2 sizes ",
+  "included": [
+    "Clear customised balloon",
+    "Gift box "
+  ],
+  "options": "2 sizes available",
   "on_home": true
 }
