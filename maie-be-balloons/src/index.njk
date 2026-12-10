@@ -20,11 +20,11 @@ balloons: true
 
 <section class="sec" id="occasions">
 <div class="inner stack">
-<div class="headrow">{% set rot = -8 %}{% include "bow.svg.njk" %}<h2 class="sechead serif">{{ home.occasions_heading }}</h2>{% set rot = 8 %}{% include "bow.svg.njk" %}</div>
-<p class="lede">{{ home.occasions_intro }}</p>
+<div class="headrow reveal">{% set rot = -8 %}{% include "bow.svg.njk" %}<h2 class="sechead serif">{{ home.occasions_heading }}</h2>{% set rot = 8 %}{% include "bow.svg.njk" %}</div>
+<p class="lede reveal">{{ home.occasions_intro }}</p>
 <div class="cards">
 {% for o in occasions | sortedValues("order") %}
-<article class="card occ">
+<article class="card occ reveal">
 <h3 class="serif">{{ o.title }}</h3>
 <div class="ph"><img src="{{ o.photo | img(480) }}" alt="{{ o.alt }}" loading="lazy" width="480" height="600"></div>
 <div class="body"><p>{{ o.text }}</p><a class="ul" href="/enquire/">Plan yours →</a></div>
@@ -36,11 +36,11 @@ balloons: true
 
 <section class="sec sec-types types" id="types">
 <div class="inner stack">
-<div class="headrow">{% set rot = -8 %}{% include "bow.svg.njk" %}<h2 class="sechead serif">{{ home.displays_heading }}</h2>{% set rot = 8 %}{% include "bow.svg.njk" %}</div>
-<p class="lede">{{ home.displays_intro }}</p>
+<div class="headrow reveal">{% set rot = -8 %}{% include "bow.svg.njk" %}<h2 class="sechead serif">{{ home.displays_heading }}</h2>{% set rot = 8 %}{% include "bow.svg.njk" %}</div>
+<p class="lede reveal">{{ home.displays_intro }}</p>
 <div class="cards">
 {% for d in displays | sortedValues("order") %}{% if d.on_home %}
-<article class="card typ">
+<article class="card typ reveal">
 <h3 class="serif">{{ d.title }}</h3>
 <div class="ph"><img src="{{ d.photo | img(600) }}" alt="{{ d.alt }}" loading="lazy" width="600" height="750"></div>
 <div class="body"><p>{{ d.short }}</p>
@@ -53,10 +53,10 @@ balloons: true
 
 <section class="recent" id="recent">
 <div class="inner">
-<div class="recent-top"><h2 class="serif">{{ home.recent_heading }}</h2><a class="btn btn-white btn-md" href="{{ footer.instagram }}">Follow on Instagram</a></div>
+<div class="recent-top reveal"><h2 class="serif">{{ home.recent_heading }}</h2><a class="btn btn-white btn-md" href="{{ footer.instagram }}">Follow on Instagram</a></div>
 <div class="grid3">
 {% for g in gallery | sortedValues("date", true) | onlyTrue("recent") | first3 %}
-<a class="ph" href="{{ footer.instagram }}"><img src="{{ g.photo | img(600) }}" alt="{{ g.alt }}" loading="lazy" width="600" height="750"></a>
+<a class="ph reveal" href="{{ footer.instagram }}"><img src="{{ g.photo | img(600) }}" alt="{{ g.alt }}" loading="lazy" width="600" height="750"></a>
 {% endfor %}
 </div>
 </div>
@@ -65,8 +65,8 @@ balloons: true
 <section class="band" id="book">
 <div class="scal" aria-hidden="true"></div>
 <div class="inner">
-<h2 class="serif">{{ home.band_heading }}</h2>
-<p>{{ home.band_text }}</p>
-<a class="btn btn-cream" href="/enquire/">Enquire</a>
+<h2 class="serif reveal">{{ home.band_heading }}</h2>
+<p class="reveal">{{ home.band_text }}</p>
+<a class="btn btn-cream reveal" href="/enquire/">Enquire</a>
 </div>
 </section>

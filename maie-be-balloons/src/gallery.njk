@@ -16,9 +16,9 @@ permalink: /gallery/
 </div>
 <div class="gal">
 {% for g in gallery | sortedValues("date", true) %}
-<div class="ph" data-occ="{{ g.occasion }}"><img src="{{ g.photo | img(500) }}" alt="{{ g.alt }}" loading="lazy" width="500" height="625"></div>
+<div class="ph reveal" data-occ="{{ g.occasion }}"><img src="{{ g.photo | img(500) }}" alt="{{ g.alt }}" loading="lazy" width="500" height="625"></div>
 {% endfor %}
 </div>
-<div class="follow"><p>{{ gallerypage.follow_text }}</p><a class="btn btn-white btn-md" href="{{ footer.instagram }}">Follow on Instagram</a></div>
+<div class="follow reveal"><p>{{ gallerypage.follow_text }}</p><a class="btn btn-white btn-md" href="{{ footer.instagram }}">Follow on Instagram</a></div>
 </div>
 </section>

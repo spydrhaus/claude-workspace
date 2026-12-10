@@ -10,7 +10,7 @@ permalink: /services/
 <section class="svcs">
 <div class="inner">
 {% for d in displays | sortedValues("order") %}
-<article class="svc" id="{{ d.title | slugify }}">
+<article class="svc reveal" id="{{ d.title | slugify }}">
 <div class="ph"><img src="{{ d.photo | img(800) }}" alt="{{ d.alt }}" loading="lazy" width="800" height="600"></div>
 <div class="txt">
 <h2 class="serif">{{ d.title }}</h2>
@@ -24,14 +24,14 @@ permalink: /services/
 </section>
 <section class="faqs">
 <div class="inner">
-<h2 class="serif">{{ services.faqs_heading }}</h2>
-<div class="faqgrid">{% for f in services.faqs %}<div class="faq"><h3>{{ f.title }}</h3><p>{{ f.answer }}</p></div>{% endfor %}</div>
+<h2 class="serif reveal">{{ services.faqs_heading }}</h2>
+<div class="faqgrid">{% for f in services.faqs %}<div class="faq reveal"><h3>{{ f.title }}</h3><p>{{ f.answer }}</p></div>{% endfor %}</div>
 </div>
 </section>
 <section class="band band-flat">
 <div class="inner">
-<h2 class="serif">{{ services.band_heading }}</h2>
-<p>{{ services.band_text }}</p>
-<a class="btn btn-cream" href="/enquire/">Enquire</a>
+<h2 class="serif reveal">{{ services.band_heading }}</h2>
+<p class="reveal">{{ services.band_text }}</p>
+<a class="btn btn-cream reveal" href="/enquire/">Enquire</a>
 </div>
 </section>
