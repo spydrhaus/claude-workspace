@@ -10,6 +10,7 @@ public_folder: "/images/uploads"
 site_url: "https://maiebeballoons.co.uk"   # change to the real domain
 display_url: "https://maiebeballoons.co.uk"
 locale: "en"
+logo_url: "/assets/img/doily.webp"
 publish_mode: simple
 
 collections:
@@ -80,6 +81,7 @@ collections:
 
   # ---------- Display types: cards on Home + rows on Services ----------
   - name: "displays"
+    editor: { preview: false }
     label: "Displays and prices"
     label_singular: "display"
     folder: "maie-be-balloons/src/_data/displays"
@@ -93,6 +95,7 @@ collections:
     summary: "{{order}}. {{title}} (from {{price_from}})"
     fields:
       - { name: "title", label: "Name", widget: "string" }
+      - { name: "price_from", label: "Price from", widget: "string", hint: "Just the price, e.g. £120. The site adds the word From." }
       - { name: "order", label: "Position (1 = first)", widget: "number", value_type: "int" }
       - { name: "photo", label: "Photo", widget: "image", choose_url: false }
       - { name: "alt", label: "Describe the photo", widget: "string", hint: "A short description for blind visitors and Google, e.g. Pink balloon arch round a birthday backdrop" }
@@ -100,11 +103,11 @@ collections:
       - { name: "description", label: "Description (Services & prices page)", widget: "text" }
       - { name: "included", label: "What's included", label_singular: "item", widget: "list", field: { name: "item", label: "Item", widget: "string" } }
       - { name: "options", label: "Sizes or options", widget: "string", required: false }
-      - { name: "price_from", label: "Price from", widget: "string", hint: "Just the price, e.g. £120. The site adds the word From." }
       - { name: "on_home", label: "Show on the home page", widget: "boolean", default: true }
 
   # ---------- Occasion cards ----------
   - name: "occasions"
+    editor: { preview: false }
     label: "Occasions"
     label_singular: "occasion"
     folder: "maie-be-balloons/src/_data/occasions"
@@ -123,6 +126,7 @@ collections:
 
   # ---------- Gallery: one entry per photo ----------
   - name: "gallery"
+    editor: { preview: false }
     label: "Gallery photos"
     label_singular: "gallery photo"
     folder: "maie-be-balloons/src/_data/gallery"
