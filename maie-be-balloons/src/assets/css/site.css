@@ -2,7 +2,6 @@
 :root{--green:#2F5540;--ink:#1F3D2B;--cream:#F7EBD1;--paper:#FFFDF8;--white:#FFFFFF;--muted:#33493B;--mint:#A8D5B5;--sage:#9FB19F;--gold:#C9A04F;--line:#E4D8BC;
   --stripes:repeating-linear-gradient(90deg,#2F5540 0 48px,#F7EBD1 48px 96px)}
 *,*::before,*::after{box-sizing:border-box}
-html,body{overflow-x:clip}
 body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip}
 img{max-width:100%}
 a{color:var(--green)}a:hover{color:var(--ink)}
@@ -38,7 +37,7 @@ a{color:var(--green)}a:hover{color:var(--ink)}
 
 /* home hero */
 .hero{position:relative;min-height:640px;min-height:calc(100vh - 26px);min-height:calc(100svh - 26px);padding:44px 24px 72px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:var(--stripes);overflow-x:clip}
-.hero maie-balloons{position:absolute;inset:0;z-index:1}
+.hero maie-balloons{position:absolute;inset:0;z-index:1;overflow:hidden;contain:paint}
 .hero .doily{position:relative;z-index:2;width:min(500px,84vw);aspect-ratio:1/1}
 .hero .doily img{width:100%;height:100%;display:block;filter:drop-shadow(0 12px 26px rgba(20,40,28,.28))}
 .tagline{position:relative;z-index:2;margin:0;max-width:520px;text-align:center;font-size:16px;line-height:1.45;font-weight:600;background:var(--cream);padding:10px 22px;border-radius:999px}

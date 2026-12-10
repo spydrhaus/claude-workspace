@@ -115,8 +115,8 @@
       if (gone) {
         if (!b.free) { b.free = true; b.fvy = -2.5; b.snap = 1; }
         b.fvy = Math.max(b.fvy - 0.16, -11);
-        b.fy += b.fvy;
-        b.fx += Math.sin(t * 1.6 + b.ph) * 0.9 + b.dir * 0.35;
+        b.fy = Math.max(b.fy + b.fvy, -1400);   // stop once well off the top
+        b.fx = Math.max(-400, Math.min(400, b.fx + Math.sin(t * 1.6 + b.ph) * 0.9 + b.dir * 0.35));
       } else {
         b.free = false;
         b.fy *= 0.86; b.fx *= 0.86;
