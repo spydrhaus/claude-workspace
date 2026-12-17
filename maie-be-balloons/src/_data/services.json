@@ -1,27 +1,27 @@
 {
-  "seo_title": "Services & prices | Maie-be Balloons",
-  "seo_description": "Balloon arches, hoops, bobo balloons, number stacks and garlands made to order in Shepperton. Prices from, delivery and set-up.",
   "heading": "Services & prices",
   "intro": "Every display is made to order in your colours. Prices are a starting guide, and we'll confirm yours once we know the details.",
   "faqs_heading": "Good to know",
   "faqs": [
     {
       "title": "Delivery and set-up",
-      "answer": "[How delivery and set-up work]"
+      "answer": "We do offer delivery depending on location! And all displays we set up at your venue "
     },
     {
       "title": "Deposits and booking",
-      "answer": "[How much deposit secures your date]"
+      "answer": "Booking with us requires a 50% deposit"
     },
     {
       "title": "Areas we cover",
-      "answer": "Shepperton and [OTHER AREAS]."
+      "answer": "Shepperton and all surrounding areas"
     },
     {
       "title": "Collection afterwards",
-      "answer": "[Whether displays are collected afterwards]"
+      "answer": "Collection of all hired props can be discussed on enquiry due to venues terms and conditions"
     }
   ],
   "band_heading": "Not sure what you need?",
-  "band_text": "Tell us about the day and we'll suggest a display to suit the room and the budget."
+  "band_text": "Tell us about the day and we'll suggest a display to suit the room and the budget.",
+  "seo_title": "Services & prices | Maie-be Balloons",
+  "seo_description": "Balloon arches, hoops, bobo balloons, number stacks and garlands made to order in Shepperton. Prices from, delivery and set-up."
 }
